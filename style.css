@@ -1,0 +1,255 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Hanken Grotesk", sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: hsl(221, 100%, 96%);
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border-radius: 24px;
+    background-color: white;
+    box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.container1 {
+    background-image: linear-gradient(to bottom, hsl(252, 100%, 67%), hsl(241, 81%, 54%));
+    border-radius: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px;
+}
+
+.result {
+    color: hsl(241, 100%, 89%);
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.total {
+    border-radius: 50%;
+    background-image: linear-gradient(to bottom, hsla(256, 72%, 46%, 1), hsla(241, 72%, 46%, 0));
+    height: 180px;
+    width: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: hsl(0, 0%, 100%);
+}
+
+.total h1 {
+    font-size: 60px;
+}
+
+.over1 {
+    color: hsl(241, 100%, 89%);
+    font-size: 14px;
+}
+
+.great {
+    color: white;
+    font-size: 28px;
+    margin-bottom: 16px;
+}
+
+.desc {
+    max-width: 24ch;
+    text-align: center;
+}
+
+.desc p {
+    line-height: 1.4;
+    word-wrap: break-word;
+    color: hsl(241, 100%, 89%);
+}
+
+.container2 {
+    padding: 40px;
+}
+
+.header {
+    color: hsl(224, 30%, 27%);
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.category {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+}
+
+.reaction {
+    background-color: hsla(0, 100%, 67%, .10);
+    padding: 12px;
+    display: flex;
+    justify-content: space-between;
+    gap: 80px;
+    align-items: center;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.label1 {
+    display: flex;
+    gap: 8px;
+}
+
+.label1 h2 {
+    color: hsl(0, 100%, 67%);
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.score {
+    color: hsl(224, 30%, 27%);
+    font-weight: 700;
+}
+
+.over {
+    color: hsla(224, 30%, 27%, .50);
+    font-weight: 700;
+}
+
+.memory {
+    padding: 12px;
+    display: flex;
+    justify-content: space-between;
+    gap: 80px;
+    align-items: center;
+    border-radius: 12px;
+    background-color: hsla(39, 100%, 56%, .10);
+    margin-bottom: 20px;
+}
+
+.label2 {
+    display: flex;
+    gap: 8px;
+}
+
+.label2 h2 {
+    color: hsl(39, 100%, 56%);
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.verbal {
+    padding: 12px;
+    display: flex;
+    justify-content: space-between;
+    gap: 80px;
+    align-items: center;
+    border-radius: 12px;
+    background-color: hsla(166, 100%, 37%, .10);
+    margin-bottom: 20px;
+}
+
+.label3 {
+    display: flex;
+    gap: 8px;
+}
+
+.label3 h2 {
+    color: hsl(166, 100%, 37%);
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.visual {
+    padding: 12px;
+    display: flex;
+    justify-content: space-between;
+    gap: 80px;
+    align-items: center;
+    border-radius: 12px;
+    background-color: hsla(234, 85%, 45%, .10);
+    margin-bottom: 20px;
+}
+
+.label4 {
+    display: flex;
+    gap: 8px;
+}
+
+.label4 h2 {
+    color: hsl(234, 85%, 45%);
+    font-size: 16px;
+    font-weight: 500;
+}
+
+button {
+    justify-content: center;
+    background: hsl(224, 30%, 27%);
+    border: none;
+    width: 100%;
+    padding: 16px;
+    border-radius: 28px;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    margin-top: 20px;
+    cursor: pointer;
+
+}
+
+button:hover {
+    background: linear-gradient(to bottom, hsl(252, 100%, 67%), hsl(241, 81%, 54%));
+
+}
+
+@media all and (max-width:700px) {
+    body {
+        display: block;
+        height: auto;
+    }
+
+    .container {
+        
+        display: flex;
+        flex-direction: column;
+    }
+
+    .container1 {
+        padding: 24px 40px 40px 40px;
+        border-radius: 0 0 24px 24px;
+    }
+
+    .result {
+        font-size: 18px;
+        margin-bottom: 20px;
+    }
+
+    .total {
+        height: 140px;
+        width: 140px;
+        margin-bottom: 20px;
+    }
+
+    .total h1 {
+        font-size: 52px;
+    }
+
+    .great {
+        font-size: 24px;
+        margin-bottom: 16px;
+    }
+
+    .desc {
+        max-width: 30ch;
+    }
+    .container2{
+        padding: 32px;
+    }
+}
